@@ -2893,7 +2893,7 @@
           <div class="form-group">
             <label>Tingkat Kelas *</label>
             <select id="mdlBankLevel" class="form-control">
-              ${['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'].map(l => `<option value="${l}" ${String(b.ClassLevel) === l ? 'selected' : ''}>Kelas ${l}</option>`).join('')}
+              ${['1', '2', '3', '4', '5', '6].map(l => `<option value="${l}" ${String(b.ClassLevel) === l ? 'selected' : ''}>Kelas ${l}</option>`).join('')}
             </select>
           </div>
           <div class="form-group">
